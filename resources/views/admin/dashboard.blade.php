@@ -376,7 +376,7 @@
         <!-- Header -->
         <header>
             <div class="brand-box">
-                <div class="brand-logo">Z</div>
+                <img src="/logo/ZEOWL.png" alt="Zeowl Infotech Logo" style="height: 44px; width: auto; object-fit: contain;">
                 <div>
                     <h1 class="brand-title">ZEOWL <span>INFOTECH</span></h1>
                     <p style="font-size: 13px; color: var(--text-muted);">PHP Laravel Core Backend &amp; REST API Hub</p>

@@ -32,9 +32,9 @@ class AdminPanelProvider extends PanelProvider
             ->path('admin')
             ->login()
             ->brandName('Zeowl Infotech')
-            ->brandLogo(asset('logo/ZEOWL-white.png'))
+            ->brandLogo(asset('logo/ZEOWL.png'))
             ->darkModeBrandLogo(asset('logo/ZEOWL-white.png'))
-            ->brandLogoHeight('2.4rem')
+            ->brandLogoHeight('2.8rem')
             ->favicon(asset('logo/favicon.png'))
             ->colors([
                 'primary' => [
