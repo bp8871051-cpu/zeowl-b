@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zeowl Infotech - Backend Management & API Hub</title>
+    <title>Ryviom IT Solutions - Backend Management & API Hub</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -376,9 +376,9 @@
         <!-- Header -->
         <header>
             <div class="brand-box">
-                <img src="/logo/ZEOWL.png" alt="Zeowl Infotech Logo" style="height: 44px; width: auto; object-fit: contain;">
+                <img src="/logo/RYVIOM.png" alt="Ryviom IT Solutions Logo" style="height: 44px; width: auto; object-fit: contain;">
                 <div>
-                    <h1 class="brand-title">ZEOWL <span>INFOTECH</span></h1>
+                    <h1 class="brand-title">RYVIOM <span>INFOTECH</span></h1>
                     <p style="font-size: 13px; color: var(--text-muted);">PHP Laravel Core Backend &amp; REST API Hub</p>
                 </div>
             </div>
@@ -615,10 +615,10 @@
                     },
                     body: JSON.stringify({
                         name: 'API Tester',
-                        email: 'test@zeowlinfotech.com',
+                        email: 'test@ryviominfotech.com',
                         phone: '+91 99999 88888',
                         service: 'Website Development',
-                        message: 'Automated test message from the Zeowl Backend Dashboard.'
+                        message: 'Automated test message from the Ryviom Backend Dashboard.'
                     })
                 });
                 const json = await res.json();

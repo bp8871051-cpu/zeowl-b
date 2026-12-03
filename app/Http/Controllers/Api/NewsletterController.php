@@ -34,7 +34,7 @@ class NewsletterController extends Controller
 
         return response()->json([
             'success' => true,
-            'message' => 'Thank you for subscribing to Zeowl Infotech updates and engineering insights!',
+            'message' => 'Thank you for subscribing to Ryviom IT Solutions updates and engineering insights!',
             'data' => [
                 'email' => $newsletter->email,
             ],

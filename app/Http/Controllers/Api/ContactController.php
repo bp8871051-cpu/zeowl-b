@@ -44,7 +44,7 @@ class ContactController extends Controller
 
         return response()->json([
             'success' => true,
-            'message' => 'Thank you! Your message has been received successfully. A Zeowl specialist will reach out within 24 hours.',
+            'message' => 'Thank you! Your message has been received successfully. A Ryviom specialist will reach out within 24 hours.',
             'data' => [
                 'id' => $contact->id,
                 'name' => $contact->name,

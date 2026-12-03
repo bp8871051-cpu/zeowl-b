@@ -52,7 +52,7 @@ class BlogPostForm
                         Grid::make(3)->schema([
                             TextInput::make('author_name')
                                 ->label('Author Name')
-                                ->default('Zeowl Engineering')
+                                ->default('Ryviom Engineering')
                                 ->maxLength(100),
                             TextInput::make('author_role')
                                 ->label('Author Role')

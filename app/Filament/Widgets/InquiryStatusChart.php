@@ -28,7 +28,7 @@ class InquiryStatusChart extends ChartWidget
         $backgroundColors = [
             '#3B82F6', // Blue for New
             '#EAB308', // Amber for Contacted
-            '#FF7900', // Zeowl Orange for In Progress
+            '#FF7900', // Ryviom Orange for In Progress
             '#10B981', // Emerald for Converted
             '#64748B', // Slate for Closed
         ];

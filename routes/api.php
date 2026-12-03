@@ -16,7 +16,7 @@ use Illuminate\Support\Facades\Route;
 
 /*
 |--------------------------------------------------------------------------
-| Zeowl Infotech API Routes
+| Ryviom IT Solutions API Routes
 |--------------------------------------------------------------------------
 */
 
@@ -24,7 +24,7 @@ use Illuminate\Support\Facades\Route;
 Route::get('/health', function () {
     return response()->json([
         'status' => 'operational',
-        'service' => 'Zeowl Infotech Backend API',
+        'service' => 'Ryviom IT Solutions Backend API',
         'version' => '1.0.0',
         'framework' => 'Laravel ' . app()->version(),
         'php_version' => PHP_VERSION,
