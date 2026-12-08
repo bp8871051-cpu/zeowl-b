@@ -376,7 +376,7 @@
         <!-- Header -->
         <header>
             <div class="brand-box">
-                <img src="/logo/RYVIOM.png" alt="Ryviom IT Solutions Logo" style="height: 44px; width: auto; object-fit: contain;">
+                <img src="/logo/ryviom-logo.png" alt="Ryviom IT Solutions Logo" style="height: 44px; width: auto; object-fit: contain;">
                 <div>
                     <h1 class="brand-title">RYVIOM <span>INFOTECH</span></h1>
                     <p style="font-size: 13px; color: var(--text-muted);">PHP Laravel Core Backend &amp; REST API Hub</p>
